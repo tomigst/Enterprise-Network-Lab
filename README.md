@@ -89,3 +89,13 @@ Open the file using Cisco Packet Tracer to inspect the network topology and devi
 ## Purpose
 
 This project was created as a practical networking exercise to develop hands-on skills and demonstrate foundational knowledge for entry-level IT Support and Network Operations Center (NOC) roles.
+
+## Network Topology
+
+![Enterprise Network Topology](network-topology.png)
+
+## Connectivity Verification
+
+The following screenshot demonstrates successful inter-VLAN communication with 0% packet loss.
+
+![Successful Ping Test](ping-test.png)
